@@ -232,13 +232,13 @@ Ayurvedic treatment for cervical spondylosis in Kerala presents a safe and non-s
 
 export const webcontents = [
   {
-    title: "Sample Web Page — Replace or Edit Me",
-    tag: "Example · Landing Page",
-    desc: "This is a placeholder card. Edit the 'webcontents' array in src/data/content.js to add your real web content projects and thumbnails.",
-    content:
-      "Open src/data/content.js in your code editor, find the 'webcontents' array, and replace this entry with your actual project details. Add an image path in the 'img' field to show a thumbnail — place image files inside the /public/images folder.",
-    img: "",
-    date: "2026-06-10",
+    title: "Study Abroad Consultants in Dubai",
+    tag: "UniWhereCity · SEO Web Content",
+    desc: "SEO and AEO-optimized website content crafted for an international education consultancy, targeting students in Dubai seeking overseas education and university admission guidance.",
+    content: "Website content developed for UniWhereCity with a focus on organic search visibility, user engagement, and lead generation.",
+    img: "/images/uniwherecity.webp",
+    url: "https://uniwherecity.com/study-abroad-dubai",
+    date: "2026-09-10",
   },
 ];
 

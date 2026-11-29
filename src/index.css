@@ -406,3 +406,9 @@
   }
   .mobile-menu.show{display:flex;}
   .mobile-menu a{padding:16px var(--pad); border-top:1px solid var(--line); font-size:15px; font-weight:500;}
+/* UniWhereCity thumbnail adjustment */
+.card-thumb img[src="/images/uniwherecity.webp"] {
+  object-fit: contain;
+  object-position: center;
+  background: #f0eee8;
+}

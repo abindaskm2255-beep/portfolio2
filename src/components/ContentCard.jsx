@@ -15,7 +15,14 @@ function formatDate(iso) {
 
 export default function ContentCard({ item, type, onOpen }) {
   return (
-    <article className="card reveal in" onClick={() => onOpen(item, type)}>
+    <article
+  className="card reveal in"
+  onClick={() =>
+    item.url
+      ? window.open(item.url, "_blank", "noopener,noreferrer")
+      : onOpen(item, type)
+  }
+>
       <div className="card-thumb">
         {item.img ? (
           <img src={item.img} alt={item.title} loading="lazy" />
@@ -23,7 +30,9 @@ export default function ContentCard({ item, type, onOpen }) {
           <div className="no-img">No thumbnail</div>
         )}
         <div className="card-thumb-overlay">
-          <span>Read {type === "blog" ? "blog" : "details"}</span>
+          <span>
+  {item.url ? "View website" : type === "blog" ? "Read blog" : "Read details"}
+</span>
         </div>
       </div>
       <div className="card-body">
@@ -35,7 +44,7 @@ export default function ContentCard({ item, type, onOpen }) {
         <div className="card-foot">
           <span>{formatDate(item.date)}</span>
           <span className="read-link">
-            Read more <ArrowIcon size={12} />
+           {item.url ? "View Live Website" : "Read more"} <ArrowIcon size={12} />
           </span>
         </div>
       </div>
