@@ -26,23 +26,23 @@ export default function Hero({ profile, blogCount, webCount }) {
           </div>
         </div>
         <div className="hero-stats">
-          <div className="stat">
-            <b>{blogCount}</b>
-            <span>Blogs Published</span>
-          </div>
-          <div className="stat">
-            <b>{webCount}</b>
-            <span>Web Pages Written</span>
-          </div>
-          <div className="stat">
-            <b>25+</b>
-            <span>Clients Served</span>
-          </div>
-          <div className="stat">
-            <b>100%</b>
-            <span>SEO-First Content</span>
-          </div>
-        </div>
+  <div className="stat">
+    <b>100+</b>
+    <span>Blogs Published</span>
+  </div>
+  <div className="stat">
+    <b>50+</b>
+    <span>Web Pages Written</span>
+  </div>
+  <div className="stat">
+    <b>25+</b>
+    <span>Clients Served</span>
+  </div>
+  <div className="stat">
+    <b>100%</b>
+    <span>SEO-First Content</span>
+  </div>
+</div>
       </div>
     </section>
   );
