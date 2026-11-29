@@ -287,7 +287,7 @@ export const profile = {
   about1:
     "I'm a freelance content writer and digital marketer based in Kerala, India, working in an agency-style capacity for a recurring roster of clients across interior design, digital marketing, wellness, heavy equipment, and export industries.",
   about2:
-    "My work spans SEO-optimized blogs, location-specific landing pages, product pages, and full web copy — always written to sound human first, and to rank second. I pair writing with front-end skills, so I can also build the pages the words live on.",
+  "My work spans SEO-optimized blogs, location-specific landing pages, product pages, and full website copy. I focus on creating human-first content that connects with readers, improves organic search visibility, and supports business growth. My approach also incorporates AEO and GEO strategies to optimize content for AI-powered search engines.",
   blurb:
     "Available for freelance content and web copy projects. Based in Kerala, working with clients across India and the GCC.",
   email: "abin22559@gmail.com",
@@ -297,7 +297,7 @@ export const profile = {
     { label: "SEO Content Writing", detail: "Blogs · Landing Pages" },
     { label: "Web Copywriting", detail: "Product · Service Pages" },
     { label: "Local & International SEO", detail: "Kerala · GCC Markets" },
-    { label: "Front-End Development", detail: "HTML · CSS · JS" },
+    { label: "AEO & GEO Optimization", detail: "AI Search · Google AI Overviews" },
   ],
 };
 
