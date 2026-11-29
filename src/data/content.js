@@ -187,7 +187,7 @@ Businesses should not have to choose between AI search and conventional search. 
 {
   title: "Cervical Spondylosis Symptoms: Early Signs, Warning Signs & When to Seek Help",
   tag: "Ayurvedic treatment for cervical spondylosis in Kerala ",
-desc: "Combining Ayurveda and modern medicine enables us to effectively target the causes of cervical spondylosis and so avoid any negative impact on a person’s life.has done its maximum to help here as well by optimizing content, website performance, backlinks, and user experience.",
+desc: "Combining Ayurveda and modern medicine enables us to effectively target the causes of cervical spondylosis and so avoid any negative impact on a person’s life.",
   content: `
 Cervical spondylosis refers to the age-related deterioration of the intervertebral discs and joints in the neck. Although aching in the neck can often linked to general tiredness, identifying the early symptoms of this condition can help avoid further complications such as nerve compression and rigidity.
 Our doctors at Rasayana Ayurveda Centre - an NABH accredited Ayurvedic hospital in Kochi – place great importance on early and correct diagnosis. Combining Ayurveda and modern medicine enables us to effectively target the causes of cervical spondylosis and so avoid any negative impact on a person’s life.
@@ -219,7 +219,7 @@ Consult a physician if neck pain continues for more than a few weeks, is affecti
 Ayurvedic treatment for cervical spondylosis in Kerala presents a safe and non-surgical option for the healing of cervical spondylosis. At Rasayana Ayurveda Centre we deliver individualised Ayurvedic therapy together with physiotherapy and exercise. Our expert doctors including our chief Dr. V. Madhavachandran, prescribe specific Ayurvedic treatments such as Greeva Vasti, Podikizhi and Nasyam to effectively support the health of the neck and enable people to move freely once again.
 
   `,
-  img: "/images/ayr.png",
+  img: "/images/ktc.webp",
   date: "2026-07-21",
 },
 
