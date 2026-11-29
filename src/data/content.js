@@ -223,6 +223,42 @@ Ayurvedic treatment for cervical spondylosis in Kerala presents a safe and non-s
   date: "2026-07-21",
 },
 
+{
+  title: "What Jewellery Should a Bride Choose for Her Engagement Ceremony",
+  tag: "jewellery in Kerala ",
+desc: "When looking for engagement jewellery in Kerala, try to keep the pieces simple.",
+  content: `
+opt for a diamond/platinum ring, with subtle chains, matching earrings and a couple of fine bangles. Ensure you wear a comfortable set, and choose complementary colours. When looking for engagement jewellery in Kerala, try to keep the pieces simple. As the ring will be seen in photographs, you want this to stand out.
+
+Begin with Ring
+As the ring is the focal point of the day, take the time to choose it well. For engagement rings, people opt for a single diamond or a small cluster of certified stones. You can go for platinum for a cool metallic look, or yellow gold for a warm, or rose gold for a soft romantic feel. Ensure the ring is set to sit flat on the finger, to avoid catching on your sleeves/ saree as you will be wearing it for a long period of time. Ensure to get your ring size measured a few weeks in advance. However, it is also a good idea to double check close to the date. In hot weather, fingers may swell and a ring which seems a little tight in-store may seem uncomfortable later in the day.
+
+Plan and Choose a Necklace
+Choose a subtle necklace. Simple fine gold chains with a small pendant, or diamond necklaces which sit just below the collarbone will be fine and comfortable. Consider your costume, so it will be matching. If wearing a boat or high neck top, a slightly longer necklace will look good. If wearing a very deep neckline, a short dainty necklace will look best.
+
+Earrings and Bangles
+If wearing a detailed necklace, opt for simple studs. If the necklace is simple, small jhumkas or drip earrings can be worn. Ensure that either the earrings or necklace remain simple. On the hand, opt for a couple of thin bangles or a thin bracelet to compliment the ring. Thick kadas may hide the ring in photos.
+
+Match Your Jewellery with Costume
+If you’re wearing a cream and gold Kasavu saree, pieces which have warm hues of yellow gold will look great. Pastel colours in sarees, gowns and lehenga’s will look more complementary in diamonds or white gold, and platinum. Try matching the jewellery with the colour of the fabric in natural light to see how they match. In stores, lighting can sometimes give the wrong impression of the colours.
+
+Avoid heavy sets, use it for wedding day
+Avoid wearing heavy jewellery such as Palakka Mala, Kasu Mala and layered sets in the engagement. A more delicate style is appropriate. However, if you wish to incorporate traditional styles into your jewellery, wearing a small pendant with a motif relating to temples, or a traditional pair of jhumkas in gold can give a traditional Kerala style without being too overpowering.
+Plan budget Around the Weight
+As gold is weighed to calculate its price, ensuring that the weight is low will mean you save money. Many people choose lighter, 18 carat gold in engagement sets, as they look elegant without being expensive. Ensure to receive a written breakdown of the costs involved. Ensure that the gold has received a BIS hallmark and that diamonds have certificates. Choose pieces which you can wear at other events in the future (such as at a cousin’s wedding or a festival) to maximise the value for money. Aim to shop for your jewellery 2-3 months in advance, so that you have time to have it adjusted to fit, or made bespoke.
+
+Things to Consider While Choosing a Jeweller
+The best jewellery in Kerala will be transparent with their pricing and will break down the cost for you for avoiding confusion. Usually, price of gold will make the customers a bit confused, many charges like the making charges, different type of taxes, etc are included in it, so a best explanation will help to avoid the confusion while purchasing gold. Ensure the gold is hallmarked, diamonds are certified, there is clear return policy, and friendly staff who will not encourage over heavy pieces.
+Rajakumari Gold and Diamonds provide 100% BIS hallmarked gold and certified diamonds. We also have a fair price policy, zero deduction returns on second hand gold, and assured lifetime maintenance on purchases. We have bridal sets, diamond ranges and platinum rings in our stores in Thiruvananthapuram, Kollam and Thrissur. Our designers can make rings or necklaces based on your ideas.
+
+Make Your Purchases Wisely
+As an engagement marks the first public step in your major life event, ensure that the jewellery matches your personality. Choose a ring which you will be happy looking at in years to come. Build the rest of your jewellery around this. It is a good idea to ask someone to be honest with you to make sure that what you choose works for you. If you would like to try out some combinations, book an appointment in your local Rajakumari store.
+
+  `,
+  img: "/images/bridal-engagement-jewellery.webp",
+  date: "2026-07-21",
+},
+
 
 
 
