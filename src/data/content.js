@@ -276,10 +276,19 @@ export const webcontents = [
     url: "https://uniwherecity.com/study-abroad-dubai",
     date: "2026-09-10",
   },
+  {
+  title: "Kerala Traditional Ornaments",
+  tag: "Rajakumari Gold & Diamonds · SEO Web Content",
+  desc: "SEO and AEO-focused collection page content showcasing Kerala's traditional gold jewellery, cultural heritage, bridal ornaments, and jewellery buying guidance.",
+  content: "E-commerce collection page content developed for Rajakumari Gold & Diamonds, focusing on search visibility, customer education, and commercial search intent.",
+  img: "/images/rajakumari.webp",
+  url: "https://rajakumarigold.com/collection/kerala-traditional-ornaments",
+  date: "2026-06-15",
+},
 ];
 
 export const profile = {
-  name: "Abin",
+  name: "Abindas K M",
   role: "Content Writer & Digital Marketer",
   // Use "\n" where you want the headline to break onto a new line.
   headline: "Words that rank,\nread, and convert",
