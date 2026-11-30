@@ -1,26 +1,42 @@
 import { useState } from "react";
 import ArrowIcon from "./ArrowIcon.jsx";
-import { profile } from "../data/content.js";
+import { profile, FORMSPREE_ENDPOINT } from "../data/content.js";
 
 export default function ContactForm() {
   const [sending, setSending] = useState(false);
   const [showPopup, setShowPopup] = useState(false);
 
-  function handleSubmit(e) {
-    e.preventDefault();
+  async function handleSubmit(e) {
+  e.preventDefault();
 
-    setSending(true);
+  const form = e.currentTarget;
+  setSending(true);
 
-    setTimeout(() => {
-      e.target.reset();
-      setSending(false);
+  try {
+    const response = await fetch(FORMSPREE_ENDPOINT, {
+      method: "POST",
+      body: new FormData(form),
+      headers: {
+        Accept: "application/json",
+      },
+    });
+
+    if (response.ok) {
+      form.reset();
       setShowPopup(true);
 
       setTimeout(() => {
         setShowPopup(false);
       }, 3000);
-    }, 700);
+    } else {
+      alert("Unable to send message. Please try again.");
+    }
+  } catch (error) {
+    alert("Something went wrong. Please try again.");
+  } finally {
+    setSending(false);
   }
+}
 
   return (
     <>

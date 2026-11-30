@@ -322,4 +322,4 @@ export const profile = {
 // TODO: paste your Formspree endpoint here — see the setup instructions
 // provided alongside this project. Sign up at formspree.io with your
 // email, create a form, and replace the URL below with the one it gives you.
-export const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+export const FORMSPREE_ENDPOINT = "https://formspree.io/f/mnpdkbgl";
