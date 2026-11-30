@@ -285,6 +285,15 @@ export const webcontents = [
   url: "https://rajakumarigold.com/collection/kerala-traditional-ornaments",
   date: "2026-06-15",
 },
+{
+  title: "Pest Control & Cleaning Services in Dubai",
+  tag: "Homeguard UAE · SEO Web Content",
+  desc: "SEO and conversion-focused website content for a pest control and professional cleaning company, targeting residential and commercial customers across Dubai and the UAE.",
+  content: "Service-based website copy developed for Homeguard UAE, focusing on local search visibility, customer engagement, service awareness, and lead generation.",
+  img: "/images/homeguard.webp",
+  url: "https://homeguardpestcontroluae.com/",
+  date: "2026-09-21",
+},
 ];
 
 export const profile = {
